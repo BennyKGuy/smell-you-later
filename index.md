@@ -31,7 +31,7 @@
 # Tasty Phoenix By Chris
 ========================
 
-![a phoenix causes a fox some indigestion](Comix/Chris/TastyPhoenix.PNG)
+![a phoenix causes a fox some indigestion](Comix/Chris/TastyPhoenix.png)
 
 # Full Moon By Chris
 ![a boy learns not to moon werewolves](Comix/Chris/FullMoon.png)
